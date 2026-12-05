@@ -1,0 +1,62 @@
+{
+  "id": "language",
+  "title": "语言学习",
+  "description": "英语与小语种、词汇、词典、口语与标化备考。",
+  "items": [
+    {
+      "name": "欧路词典",
+      "url": "https://www.eudic.net/",
+      "description": "支持多语种与离线词库的词典软件，可导入自定义词典。"
+    },
+    {
+      "name": "扇贝",
+      "url": "https://www.shanbay.com/",
+      "description": "以单词、阅读与听力训练为主的英语学习平台。"
+    },
+    {
+      "name": "百词斩",
+      "url": "https://www.baicizhan.com/",
+      "description": "以图背单词为特色的英语词汇学习应用。"
+    },
+    {
+      "name": "墨墨背单词",
+      "url": "https://www.maimemo.com/",
+      "description": "基于记忆曲线的英语词汇学习工具。"
+    },
+    {
+      "name": "Duolingo",
+      "url": "https://www.duolingo.com/",
+      "description": "游戏化的多语种学习应用，覆盖英语与常见小语种。"
+    },
+    {
+      "name": "Anki",
+      "url": "https://apps.ankiweb.net/",
+      "description": "开源间隔重复记忆工具，可自制语言与考试卡片。"
+    },
+    {
+      "name": "BBC Learning English",
+      "url": "https://www.bbc.co.uk/learningenglish/",
+      "description": "BBC 的免费英语学习资源，含新闻、语法与听力课程。"
+    },
+    {
+      "name": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/",
+      "description": "剑桥大学出版社的英英/英汉词典与例句库。"
+    },
+    {
+      "name": "italki",
+      "url": "https://www.italki.com/",
+      "description": "连接全球语言教师的在线一对一课程平台。"
+    },
+    {
+      "name": "LingQ",
+      "url": "https://www.lingq.com/",
+      "description": "通过阅读与听力材料积累词汇的多语种学习平台。"
+    },
+    {
+      "name": "YouGlish",
+      "url": "https://youglish.com/",
+      "description": "用视频中的真实语境查询单词发音与用法。"
+    }
+  ]
+}

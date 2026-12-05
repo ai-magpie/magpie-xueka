@@ -1,0 +1,72 @@
+{
+  "id": "study-abroad",
+  "title": "留学与奖学金",
+  "description": "申请系统、标化、签证、奖学金与海外生活，以中国学生出国路径为主。",
+  "items": [
+    {
+      "name": "国家留学基金委",
+      "url": "https://www.csc.edu.cn/",
+      "description": "国家公派留学与奖学金项目的官方管理平台。"
+    },
+    {
+      "name": "Common App",
+      "url": "https://www.commonapp.org/",
+      "description": "美国本科申请通用系统，可一次申请多所高校。"
+    },
+    {
+      "name": "UCAS",
+      "url": "https://www.ucas.com/",
+      "description": "英国本科与部分研究生课程的统一申请系统。"
+    },
+    {
+      "name": "College Board",
+      "url": "https://www.collegeboard.org/",
+      "description": "SAT、AP 等考试与大学申请服务的官方机构。"
+    },
+    {
+      "name": "IB",
+      "url": "https://www.ibo.org/",
+      "description": "国际文凭组织官网，提供 IB 课程与学校查询。"
+    },
+    {
+      "name": "DAAD",
+      "url": "https://www.daad.de/en/",
+      "description": "德国学术交流中心，提供留学德国与奖学金信息。"
+    },
+    {
+      "name": "Fulbright",
+      "url": "https://foreign.fulbrightonline.org/",
+      "description": "美国富布赖特项目面向国际学生的申请入口。"
+    },
+    {
+      "name": "Chevening",
+      "url": "https://www.chevening.org/",
+      "description": "英国政府面向国际学生的硕士奖学金项目。"
+    },
+    {
+      "name": "Studyportals",
+      "url": "https://www.studyportals.com/",
+      "description": "按国家、专业与学位搜索海外英语授课项目。"
+    },
+    {
+      "name": "一亩三分地",
+      "url": "https://www.1point3acres.com/",
+      "description": "北美留学申请、求职与生活经验社区。"
+    },
+    {
+      "name": "寄托天下",
+      "url": "https://www.gter.net/",
+      "description": "中国学生出国留学考试与申请经验社区。"
+    },
+    {
+      "name": "EducationUSA",
+      "url": "https://educationusa.state.gov/",
+      "description": "美国国务院的官方留学咨询网络，提供院校与签证信息。"
+    },
+    {
+      "name": "Campus France",
+      "url": "https://www.campusfrance.org/",
+      "description": "法国官方留学申请与院校信息平台。"
+    }
+  ]
+}

@@ -1,25 +1,65 @@
 {
-  "comment": "最近复核于 2026-11-29：403 反爬策略可能随站点调整，巡检时若某域名恢复可访问，结果会按 ok 计并无需移除条目。",
+  "comment": "最近复核于 2026-12-05：403 反爬策略可能随站点调整，巡检时若某域名恢复可访问，结果会按 ok 计并无需移除条目。",
   "knownRestricted": [
     {
-      "host": "platform.openai.com",
-      "reason": "文档站对自动化请求返回 403"
-    },
-    {
-      "host": "www.midjourney.com",
+      "host": "www.niche.com",
       "reason": "反爬返回 403"
     },
     {
-      "host": "www.canva.com",
+      "host": "www.schooldigger.com",
       "reason": "反爬返回 403"
     },
     {
-      "host": "www.genspark.ai",
+      "host": "www.ck12.org",
       "reason": "反爬返回 403"
     },
     {
-      "host": "www.adobe.com",
-      "reason": "部分页面反爬返回 403"
+      "host": "storylineonline.net",
+      "reason": "反爬返回 403"
+    },
+    {
+      "host": "www.topuniversities.com",
+      "reason": "反爬返回 403"
+    },
+    {
+      "host": "www.thegradcafe.com",
+      "reason": "反爬返回 403"
+    },
+    {
+      "host": "www.findaphd.com",
+      "reason": "反爬返回 403"
+    },
+    {
+      "host": "academicpositions.com",
+      "reason": "反爬返回 403"
+    },
+    {
+      "host": "www.ibo.org",
+      "reason": "反爬返回 403"
+    },
+    {
+      "host": "www.daad.de",
+      "reason": "反爬返回 403"
+    },
+    {
+      "host": "youglish.com",
+      "reason": "反爬返回 403"
+    },
+    {
+      "host": "scispace.com",
+      "reason": "反爬返回 403"
+    },
+    {
+      "host": "www.icpsr.umich.edu",
+      "reason": "反爬返回 403"
+    },
+    {
+      "host": "data.worldbank.org",
+      "reason": "反爬返回 403"
+    },
+    {
+      "host": "ctext.org",
+      "reason": "反爬返回 403"
     }
   ]
 }

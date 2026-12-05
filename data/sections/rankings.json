@@ -1,0 +1,42 @@
+{
+  "id": "rankings",
+  "title": "大学排名与学科评估",
+  "description": "大学、学科与专业排名，只收有公开方法的榜单与官方评估。",
+  "items": [
+    {
+      "name": "软科",
+      "url": "https://www.shanghairanking.cn/",
+      "description": "上海软科发布的中国与世界大学排名、学科排名。"
+    },
+    {
+      "name": "教育部学科评估",
+      "url": "https://www.cdgdc.edu.cn/xwyyjsjyxx/xkpgjg/",
+      "description": "教育部学位中心组织的全国学科评估结果。"
+    },
+    {
+      "name": "QS 世界大学排名",
+      "url": "https://www.topuniversities.com/",
+      "description": "QS 世界大学排名与学科排名，覆盖全球高校。"
+    },
+    {
+      "name": "泰晤士高等教育",
+      "url": "https://www.timeshighereducation.com/",
+      "description": "泰晤士高等教育世界大学排名与学科排名。"
+    },
+    {
+      "name": "U.S. News Education",
+      "url": "https://www.usnews.com/education",
+      "description": "美国大学与研究生院排名，含全球大学榜单。"
+    },
+    {
+      "name": "College Scorecard",
+      "url": "https://collegescorecard.ed.gov/",
+      "description": "美国教育部发布的大学费用、毕业率与收入数据。"
+    },
+    {
+      "name": "IPEDS",
+      "url": "https://nces.ed.gov/ipeds/",
+      "description": "美国国家教育统计中心的高校数据系统。"
+    }
+  ]
+}

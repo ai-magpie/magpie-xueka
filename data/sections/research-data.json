@@ -1,0 +1,82 @@
+{
+  "id": "research-data",
+  "title": "科研数据与工具",
+  "description": "数据集、统计、实验记录、可复现研究与计算环境。",
+  "items": [
+    {
+      "name": "国家统计局",
+      "url": "https://www.stats.gov.cn/",
+      "description": "国家统计数据的官方发布入口，含年鉴与普查数据。"
+    },
+    {
+      "name": "国家数据",
+      "url": "https://data.stats.gov.cn/",
+      "description": "国家统计局的数据库，可查询与下载宏观统计数据。"
+    },
+    {
+      "name": "ScienceDB",
+      "url": "https://www.scidb.cn/",
+      "description": "中国科学院建设的开放科学数据仓储，支持数据发布与 DOI 注册。"
+    },
+    {
+      "name": "北京大学开放研究数据平台",
+      "url": "https://opendata.pku.edu.cn/",
+      "description": "北京大学建设的开放研究数据发布与共享平台。"
+    },
+    {
+      "name": "Kaggle",
+      "url": "https://www.kaggle.com/",
+      "description": "数据科学社区，提供数据集、竞赛与 Notebook 环境。"
+    },
+    {
+      "name": "Google Dataset Search",
+      "url": "https://datasetsearch.research.google.com/",
+      "description": "跨网站搜索公开数据集的工具。"
+    },
+    {
+      "name": "OSF",
+      "url": "https://osf.io/",
+      "description": "开放科学框架，支持预注册、数据与代码共享。"
+    },
+    {
+      "name": "Zenodo",
+      "url": "https://zenodo.org/",
+      "description": "CERN 运营的开放数据与软件仓储，可分配 DOI。"
+    },
+    {
+      "name": "Figshare",
+      "url": "https://figshare.com/",
+      "description": "学术数据、图表与论文补充材料的共享平台。"
+    },
+    {
+      "name": "ICPSR",
+      "url": "https://www.icpsr.umich.edu/",
+      "description": "密歇根大学的社会科学数据档案库。"
+    },
+    {
+      "name": "World Bank Open Data",
+      "url": "https://data.worldbank.org/",
+      "description": "世界银行的全球发展数据开放平台。"
+    },
+    {
+      "name": "Our World in Data",
+      "url": "https://ourworldindata.org/",
+      "description": "以图表呈现全球发展数据的开放研究站点。"
+    },
+    {
+      "name": "Colab",
+      "url": "https://colab.research.google.com/",
+      "description": "Google 的云端 Jupyter Notebook 环境，提供免费算力。"
+    },
+    {
+      "name": "Jupyter",
+      "url": "https://jupyter.org/",
+      "description": "支持交互式计算与数据科学的开源 Notebook 生态。"
+    },
+    {
+      "name": "RStudio",
+      "url": "https://posit.co/products/open-source/rstudio/",
+      "description": "R 语言的集成开发环境，适合统计分析与可视化。"
+    }
+  ]
+}

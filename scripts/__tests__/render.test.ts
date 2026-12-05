@@ -34,7 +34,9 @@ test("渲染生成标记、目录、分类与工具", () => {
   assert.match(md, /- \[工具\]\(#工具\)/);
   assert.ok(md.includes("- [A \\[beta\\]](https://example.com/a%28b%29) — 示例工具。"));
   /* 维护信号：收录总数来自数据本身 */
-  assert.match(md, /收录 1 个工具/);
+  const stats = baseConfig.messages["readme.stats"] ?? "";
+  assert.ok(stats.includes("{count}"), "readme.stats 应包含 count 占位符");
+  assert.ok(md.includes(stats.replace("{count}", "1")));
   assert.match(md, /## 贡献/);
   assert.match(md, /## 许可/);
 });

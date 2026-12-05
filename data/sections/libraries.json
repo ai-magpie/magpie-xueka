@@ -1,0 +1,67 @@
+{
+  "id": "libraries",
+  "title": "开放图书馆与教材",
+  "description": "开放教材、电子书、档案与古籍，不收盗版资源。",
+  "items": [
+    {
+      "name": "中国国家图书馆",
+      "url": "https://www.nlc.cn/",
+      "description": "国家图书馆官网，提供馆藏查询、数字资源与古籍阅览。"
+    },
+    {
+      "name": "CADAL",
+      "url": "https://cadal.edu.cn/",
+      "description": "大学数字图书馆国际合作计划，提供古籍与民国书刊等数字资源。"
+    },
+    {
+      "name": "读秀",
+      "url": "https://www.duxiu.com/",
+      "description": "图书全文检索与文献传递平台，高校图书馆常用。"
+    },
+    {
+      "name": "中国哲学书电子化计划",
+      "url": "https://ctext.org/zh",
+      "description": "免费的中国古代文献与哲学原典数据库。"
+    },
+    {
+      "name": "书格",
+      "url": "https://www.shuge.org/",
+      "description": "开放分享中国古代典籍与书画扫描件的数字图书馆。"
+    },
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/",
+      "description": "非营利数字图书馆，提供网页、图书、音频与影像存档。"
+    },
+    {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/",
+      "description": "公共领域电子书库，提供多种格式的免费下载。"
+    },
+    {
+      "name": "HathiTrust",
+      "url": "https://www.hathitrust.org/",
+      "description": "由研究图书馆合作建立的数字化馆藏，含公共领域全文。"
+    },
+    {
+      "name": "OpenStax",
+      "url": "https://openstax.org/",
+      "description": "莱斯大学发起的开放教材项目，覆盖大学基础课程。"
+    },
+    {
+      "name": "LibreTexts",
+      "url": "https://libretexts.org/",
+      "description": "开放的教材与课程资源库，覆盖多学科。"
+    },
+    {
+      "name": "OAPEN",
+      "url": "https://www.oapen.org/",
+      "description": "开放获取学术图书的出版与检索平台。"
+    },
+    {
+      "name": "DOAB",
+      "url": "https://www.doabooks.org/",
+      "description": "开放获取图书目录，可检索与下载学术专著。"
+    }
+  ]
+}

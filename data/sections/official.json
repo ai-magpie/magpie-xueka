@@ -1,0 +1,42 @@
+{
+  "id": "official",
+  "title": "官方教育门户",
+  "description": "政策、学籍学历、考试报名、留学服务与官方公共平台。",
+  "items": [
+    {
+      "name": "中华人民共和国教育部",
+      "url": "https://www.moe.gov.cn/",
+      "description": "教育政策、法规与各级教育信息的官方发布入口。"
+    },
+    {
+      "name": "学信网",
+      "url": "https://www.chsi.com.cn/",
+      "description": "教育部学历查询与学籍学历认证的指定网站。"
+    },
+    {
+      "name": "中国教育考试网",
+      "url": "https://www.neea.edu.cn/",
+      "description": "教育部教育考试院官网，集中发布各类教育考试报名与成绩查询。"
+    },
+    {
+      "name": "学位网",
+      "url": "https://www.chinadegrees.cn/",
+      "description": "学位证书查询、学位认证与同等学力统考报名的官方平台。"
+    },
+    {
+      "name": "教育部留学服务中心",
+      "url": "https://www.cscse.edu.cn/",
+      "description": "国（境）外学历学位认证、留学存档与回国就业服务的官方机构。"
+    },
+    {
+      "name": "全国学生资助管理中心",
+      "url": "https://www.xszz.edu.cn/",
+      "description": "国家学生资助政策与资助信息平台的官方入口。"
+    },
+    {
+      "name": "国家智慧教育平台",
+      "url": "https://www.smartedu.cn/",
+      "description": "国家教育公共服务平台，汇聚基础教育、职业教育与高等教育资源。"
+    }
+  ]
+}

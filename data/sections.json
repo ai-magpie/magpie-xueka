@@ -1,21 +1,19 @@
 {
   "sections": [
-    "llm",
-    "video-models",
-    "image-models",
-    "audio-models",
-    "3d-models",
-    "model-platforms",
-    "local-inference",
-    "coding-agents",
-    "ai-ide",
-    "agent-frameworks",
-    "skills",
-    "mcp",
-    "ai-search",
-    "knowledge-base",
-    "productivity",
-    "learning",
-    "model-catalogs"
+    "official",
+    "k12-schools",
+    "k12-learning",
+    "universities",
+    "rankings",
+    "mooc",
+    "grad",
+    "study-abroad",
+    "language",
+    "study-tools",
+    "teaching",
+    "academic-search",
+    "writing",
+    "research-data",
+    "libraries"
   ]
 }

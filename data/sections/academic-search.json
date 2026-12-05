@@ -1,0 +1,82 @@
+{
+  "id": "academic-search",
+  "title": "学术搜索与文献",
+  "description": "论文、数据库、预印本与引用网络，含 AI 文献综述。",
+  "items": [
+    {
+      "name": "中国知网",
+      "url": "https://www.cnki.net/",
+      "description": "国内综合性学术文献数据库，覆盖期刊、学位论文与会议。"
+    },
+    {
+      "name": "万方数据",
+      "url": "https://www.wanfangdata.com.cn/",
+      "description": "国内学术文献与科技信息服务平台。"
+    },
+    {
+      "name": "维普",
+      "url": "https://www.cqvip.com/",
+      "description": "国内期刊与论文数据库，提供文献检索与引文分析。"
+    },
+    {
+      "name": "国家哲学社会科学文献中心",
+      "url": "https://www.ncpssd.org/",
+      "description": "免费开放的中文社科文献检索与下载平台。"
+    },
+    {
+      "name": "百度学术",
+      "url": "https://xueshu.baidu.com/",
+      "description": "百度旗下的学术搜索，整合中外文论文与引用信息。"
+    },
+    {
+      "name": "Google Scholar",
+      "url": "https://scholar.google.com/",
+      "description": "覆盖全球学术文献的搜索引擎，支持引用追踪。"
+    },
+    {
+      "name": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "description": "美国国家医学图书馆的生物医学文献数据库。"
+    },
+    {
+      "name": "arXiv",
+      "url": "https://arxiv.org/",
+      "description": "物理、数学、计算机等领域的预印本论文库。"
+    },
+    {
+      "name": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/",
+      "description": "AI 驱动的学术搜索，提供摘要、引用与相关论文。"
+    },
+    {
+      "name": "Connected Papers",
+      "url": "https://www.connectedpapers.com/",
+      "description": "以引用关系生成论文关系图的文献探索工具。"
+    },
+    {
+      "name": "OpenAlex",
+      "url": "https://openalex.org/",
+      "description": "开放的学术知识图谱，可查询论文、作者与机构。"
+    },
+    {
+      "name": "CORE",
+      "url": "https://core.ac.uk/",
+      "description": "聚合开放获取论文的学术搜索引擎。"
+    },
+    {
+      "name": "Elicit",
+      "url": "https://elicit.com/",
+      "description": "用 AI 辅助文献检索、筛选与综述表格生成。"
+    },
+    {
+      "name": "Consensus",
+      "url": "https://consensus.app/",
+      "description": "从论文中提取结论并给出证据的 AI 搜索工具。"
+    },
+    {
+      "name": "SciSpace",
+      "url": "https://scispace.com/",
+      "description": "AI 论文阅读与文献管理工具，支持全文问答。"
+    }
+  ]
+}

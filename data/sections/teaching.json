@@ -1,0 +1,72 @@
+{
+  "id": "teaching",
+  "title": "教师与课堂",
+  "description": "备课、课件、作业、课堂互动、LMS 与班级管理。",
+  "items": [
+    {
+      "name": "学科网",
+      "url": "https://www.zxxk.com/",
+      "description": "中小学备课资源平台，提供课件、教案与试题。"
+    },
+    {
+      "name": "菁优网",
+      "url": "https://www.jyeoo.com/",
+      "description": "中小学题库与组卷平台，可按知识点生成试卷。"
+    },
+    {
+      "name": "21世纪教育网",
+      "url": "https://www.21cnjy.com/",
+      "description": "面向中小学教师的课件、教案与试卷资源站。"
+    },
+    {
+      "name": "教习网",
+      "url": "https://www.51jiaoxi.com/",
+      "description": "中小学教学资源与备课平台，含课件与试题。"
+    },
+    {
+      "name": "Teachers Pay Teachers",
+      "url": "https://www.teacherspayteachers.com/",
+      "description": "教师之间交易教案、课件与课堂活动的平台。"
+    },
+    {
+      "name": "Edutopia",
+      "url": "https://www.edutopia.org/",
+      "description": "乔治·卢卡斯教育基金会的教学实践与课堂策略资源站。"
+    },
+    {
+      "name": "Kahoot!",
+      "url": "https://kahoot.com/",
+      "description": "课堂实时问答与游戏化测验工具。"
+    },
+    {
+      "name": "Quizizz",
+      "url": "https://quizizz.com/",
+      "description": "课堂测验与作业游戏化平台，支持自编题目。"
+    },
+    {
+      "name": "Nearpod",
+      "url": "https://nearpod.com/",
+      "description": "互动课堂演示工具，可嵌入测验、投票与虚拟现实。"
+    },
+    {
+      "name": "Google Classroom",
+      "url": "https://classroom.google.com/",
+      "description": "Google 的课堂管理与作业分发平台。"
+    },
+    {
+      "name": "Canvas",
+      "url": "https://www.instructure.com/canvas",
+      "description": "高校与 K12 使用的学习管理系统（LMS）。"
+    },
+    {
+      "name": "超星学习通",
+      "url": "https://www.chaoxing.com/",
+      "description": "超星的课程学习、作业与考试平台，国内高校常用。"
+    },
+    {
+      "name": "雨课堂",
+      "url": "https://www.yuketang.cn/",
+      "description": "清华大学推出的智慧课堂工具，支持课件推送与课堂互动。"
+    }
+  ]
+}

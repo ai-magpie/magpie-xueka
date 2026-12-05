@@ -1,0 +1,42 @@
+{
+  "id": "grad",
+  "title": "考研与研究生",
+  "description": "研招网、保研与调剂、导师、博士申请与学术职业。",
+  "items": [
+    {
+      "name": "中国研究生招生信息网",
+      "url": "https://yz.chsi.com.cn/",
+      "description": "教育部指定的研究生招生报名、调剂与招生简章发布平台。"
+    },
+    {
+      "name": "考研帮",
+      "url": "https://www.kaoyan.com/",
+      "description": "考研信息与社区平台，覆盖报考、备考、复试与调剂。"
+    },
+    {
+      "name": "小木虫",
+      "url": "https://muchong.com/",
+      "description": "以硕博研究生为主的学术交流社区，含考研、考博与基金板块。"
+    },
+    {
+      "name": "中国教育在线考研",
+      "url": "https://kaoyan.eol.cn/",
+      "description": "考研政策、院校信息与备考资料的聚合频道。"
+    },
+    {
+      "name": "GradCafe",
+      "url": "https://www.thegradcafe.com/",
+      "description": "全球研究生申请结果与面试经验社区。"
+    },
+    {
+      "name": "FindAPhD",
+      "url": "https://www.findaphd.com/",
+      "description": "博士项目与奖学金搜索平台，覆盖多国院校。"
+    },
+    {
+      "name": "Academic Positions",
+      "url": "https://academicpositions.com/",
+      "description": "面向高校与科研机构的学术职位招聘平台。"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "mooc",
+  "title": "大学公开课与 MOOC",
+  "description": "OCW、MOOC、在线学位与暑校，收平台和项目，不收单门课。",
+  "items": [
+    {
+      "name": "中国大学MOOC",
+      "url": "https://www.icourse163.org/",
+      "description": "网易与高教社合作的 MOOC 平台，汇集国内高校课程。"
+    },
+    {
+      "name": "学堂在线",
+      "url": "https://www.xuetangx.com/",
+      "description": "清华大学发起的 MOOC 平台，提供国内外高校课程与认证。"
+    },
+    {
+      "name": "网易公开课",
+      "url": "https://open.163.com/",
+      "description": "汇集国内外名校公开课、TED 演讲与纪录片的教育视频平台。"
+    },
+    {
+      "name": "智慧树",
+      "url": "https://www.zhihuishu.com/",
+      "description": "面向高校的在线课程与学分课平台。"
+    },
+    {
+      "name": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/",
+      "description": "麻省理工学院公开的课程材料库，覆盖各学科。"
+    },
+    {
+      "name": "Coursera",
+      "url": "https://www.coursera.org/",
+      "description": "全球高校与企业合作的在线课程平台，提供证书与学位项目。"
+    },
+    {
+      "name": "edX",
+      "url": "https://www.edx.org/",
+      "description": "哈佛与 MIT 创办的在线课程平台，提供微硕士与在线学位。"
+    },
+    {
+      "name": "CS50",
+      "url": "https://cs50.harvard.edu/x/",
+      "description": "哈佛大学的计算机科学入门课程，含完整视频与作业。"
+    },
+    {
+      "name": "Open Yale Courses",
+      "url": "https://oyc.yale.edu/",
+      "description": "耶鲁大学公开课，提供课程视频与教学大纲。"
+    }
+  ]
+}

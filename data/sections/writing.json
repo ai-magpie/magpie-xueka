@@ -1,0 +1,77 @@
+{
+  "id": "writing",
+  "title": "论文写作与发表",
+  "description": "引用管理、LaTeX、润色、选刊、审稿与学术规范。",
+  "items": [
+    {
+      "name": "知网研学",
+      "url": "https://x.cnki.net/",
+      "description": "知网的文献管理与论文写作工具，支持笔记与引用。"
+    },
+    {
+      "name": "LetPub",
+      "url": "https://www.letpub.com.cn/",
+      "description": "提供 SCI 期刊查询、选刊与论文润色服务的平台。"
+    },
+    {
+      "name": "Overleaf",
+      "url": "https://www.overleaf.com/",
+      "description": "在线 LaTeX 编辑器，支持协作与期刊模板。"
+    },
+    {
+      "name": "Zotero",
+      "url": "https://www.zotero.org/",
+      "description": "开源的文献管理与引用工具，支持浏览器抓取。"
+    },
+    {
+      "name": "EndNote",
+      "url": "https://endnote.com/",
+      "description": "Clarivate 的文献管理与论文引用软件。"
+    },
+    {
+      "name": "Mendeley",
+      "url": "https://www.mendeley.com/",
+      "description": "Elsevier 的文献管理与学术社交工具。"
+    },
+    {
+      "name": "Paperpile",
+      "url": "https://paperpile.com/",
+      "description": "面向 Google Docs 的文献管理与引用工具。"
+    },
+    {
+      "name": "Typst",
+      "url": "https://typst.app/",
+      "description": "现代化的排版系统，可在线协作写论文。"
+    },
+    {
+      "name": "JANE",
+      "url": "https://jane.biosemantics.org/",
+      "description": "根据标题与摘要推荐生物医学期刊的工具。"
+    },
+    {
+      "name": "Journal Finder",
+      "url": "https://journalfinder.elsevier.com/",
+      "description": "Elsevier 的期刊匹配工具，按摘要推荐期刊。"
+    },
+    {
+      "name": "Retraction Watch",
+      "url": "https://retractionwatch.com/",
+      "description": "追踪论文撤稿与学术不端事件的数据库。"
+    },
+    {
+      "name": "Think. Check. Submit.",
+      "url": "https://thinkchecksubmit.org/",
+      "description": "帮助研究者识别可信期刊与避免掠夺性期刊的指南。"
+    },
+    {
+      "name": "Grammarly",
+      "url": "https://www.grammarly.com/",
+      "description": "英文写作语法、拼写与风格检查工具。"
+    },
+    {
+      "name": "Writefull",
+      "url": "https://www.writefull.com/",
+      "description": "面向学术英语的写作润色与语言检查工具。"
+    }
+  ]
+}

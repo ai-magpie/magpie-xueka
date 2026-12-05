@@ -1,0 +1,62 @@
+{
+  "id": "k12-learning",
+  "title": "K12 学习与备考",
+  "description": "同步课程、题库、阅读与科学素养，覆盖中高考备考。",
+  "items": [
+    {
+      "name": "国家中小学智慧教育平台",
+      "url": "https://basic.smartedu.cn/",
+      "description": "教育部推出的中小学课程与教学资源平台，覆盖各学科同步课程。"
+    },
+    {
+      "name": "人教社",
+      "url": "https://www.pep.com.cn/",
+      "description": "人民教育出版社官网，提供教材、教辅与课程资源。"
+    },
+    {
+      "name": "洋葱学院",
+      "url": "https://www.yangcong345.com/",
+      "description": "以动画微课讲解中小学数理化的学习平台。"
+    },
+    {
+      "name": "作业帮",
+      "url": "https://www.zybang.com/",
+      "description": "面向中小学生的拍照搜题与作业辅导工具。"
+    },
+    {
+      "name": "猿题库",
+      "url": "https://www.yuantiku.com/",
+      "description": "中小学在线题库与练习工具，可按知识点刷题。"
+    },
+    {
+      "name": "奥数网",
+      "url": "https://www.aoshu.com/",
+      "description": "中小学数学与奥数学习资源站，含试题与专题。"
+    },
+    {
+      "name": "Khan Academy",
+      "url": "https://www.khanacademy.org/",
+      "description": "免费的非营利学习平台，覆盖数学、科学、阅读与大学先修课程。"
+    },
+    {
+      "name": "CK-12",
+      "url": "https://www.ck12.org/",
+      "description": "开放的 K12 教材与练习平台，支持按学科和年级浏览。"
+    },
+    {
+      "name": "IXL",
+      "url": "https://www.ixl.com/",
+      "description": "按年级与知识点组织的数学、语言与科学练习平台。"
+    },
+    {
+      "name": "BrainPOP",
+      "url": "https://www.brainpop.com/",
+      "description": "以动画短片讲解科学、社会与健康主题的 K12 学习站点。"
+    },
+    {
+      "name": "Storyline Online",
+      "url": "https://storylineonline.net/",
+      "description": "由演员朗读儿童绘本的免费阅读视频库。"
+    }
+  ]
+}

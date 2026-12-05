@@ -1,0 +1,97 @@
+{
+  "id": "universities",
+  "title": "大学官网与招生",
+  "description": "主要大学官网与招生入口，按地区精选，不追求全覆盖。",
+  "items": [
+    {
+      "name": "教育部全国高等学校名单",
+      "url": "https://hudong.moe.gov.cn/qggxmd/",
+      "description": "教育部公布的全国普通与成人高校名单，可按校名查询。"
+    },
+    {
+      "name": "高校所",
+      "url": "https://laosheng.top/fuwu/yuanxiao",
+      "description": "收录中国大学名录与官网链接的导航页，按办学层次与城市排列。"
+    },
+    {
+      "name": "阳光高考",
+      "url": "https://gaokao.chsi.com.cn/",
+      "description": "教育部高校招生阳光工程指定平台，发布招生政策、院校信息与志愿参考。"
+    },
+    {
+      "name": "清华大学",
+      "url": "https://www.tsinghua.edu.cn/",
+      "description": "教育部直属综合性大学，位于北京，本科招生信息见官网。"
+    },
+    {
+      "name": "北京大学",
+      "url": "https://www.pku.edu.cn/",
+      "description": "教育部直属综合性大学，位于北京，本科招生信息见官网。"
+    },
+    {
+      "name": "复旦大学",
+      "url": "https://www.fudan.edu.cn/",
+      "description": "教育部直属综合性大学，位于上海，本科招生信息见官网。"
+    },
+    {
+      "name": "上海交通大学",
+      "url": "https://www.sjtu.edu.cn/",
+      "description": "教育部直属综合性大学，位于上海，本科招生信息见官网。"
+    },
+    {
+      "name": "浙江大学",
+      "url": "https://www.zju.edu.cn/",
+      "description": "教育部直属综合性大学，位于杭州，本科招生信息见官网。"
+    },
+    {
+      "name": "南京大学",
+      "url": "https://www.nju.edu.cn/",
+      "description": "教育部直属综合性大学，位于南京，本科招生信息见官网。"
+    },
+    {
+      "name": "中国科学技术大学",
+      "url": "https://www.ustc.edu.cn/",
+      "description": "中国科学院所属的理工科大学，位于合肥，本科招生信息见官网。"
+    },
+    {
+      "name": "武汉大学",
+      "url": "https://www.whu.edu.cn/",
+      "description": "教育部直属综合性大学，位于武汉，本科招生信息见官网。"
+    },
+    {
+      "name": "华中科技大学",
+      "url": "https://www.hust.edu.cn/",
+      "description": "教育部直属综合性大学，位于武汉，本科招生信息见官网。"
+    },
+    {
+      "name": "中山大学",
+      "url": "https://www.sysu.edu.cn/",
+      "description": "教育部直属综合性大学，位于广州，本科招生信息见官网。"
+    },
+    {
+      "name": "哈尔滨工业大学",
+      "url": "https://www.hit.edu.cn/",
+      "description": "工业和信息化部直属的理工科大学，位于哈尔滨，本科招生信息见官网。"
+    },
+    {
+      "name": "西安交通大学",
+      "url": "https://www.xjtu.edu.cn/",
+      "description": "教育部直属综合性大学，位于西安，本科招生信息见官网。"
+    },
+    {
+      "name": "中国人民大学",
+      "url": "https://www.ruc.edu.cn/",
+      "description": "教育部直属综合性大学，位于北京，本科招生信息见官网。"
+    },
+    {
+      "name": "北京航空航天大学",
+      "url": "https://www.buaa.edu.cn/",
+      "description": "工业和信息化部直属的理工科大学，位于北京，本科招生信息见官网。"
+    },
+    {
+      "name": "同济大学",
+      "url": "https://www.tongji.edu.cn/",
+      "description": "教育部直属综合性大学，位于上海，本科招生信息见官网。"
+    }
+  ]
+}
