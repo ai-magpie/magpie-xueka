@@ -5,14 +5,14 @@
     "locale": "zh-CN",
     "tagline": "一份以中国大陆为主的教育与学术站点清单。",
     "description": "K12 学习、高考择校、大学官网、考研留学、学术搜索、论文写作……按场景整理；每个站点一句话说清用途；官方链接定期检查，失效会替换或移除。",
-    "seoDescription": "15 个分类收录 170+ 个教育与学术站点，覆盖 K12 学习、高考择校、大学官网、考研留学、学术搜索、论文写作与科研数据：每个分类一小段、每个站点一句话，标注官网入口，外链定期巡检。",
+    "seoDescription": "15 个分类收录 230+ 个教育与学术站点，覆盖 K12 学习、高考择校、大学官网、考研留学、学术搜索、论文写作与科研数据：每个分类一小段、每个站点一句话，标注官网入口，外链定期巡检。",
     "repo": "ai-magpie/magpie-xueka",
     "branch": "main",
     "site": "https://ai-magpie.github.io/magpie-xueka/",
     "license": "MIT",
     "author": "ai-magpie",
     "contributing": "发现遗漏或失效的站点，欢迎提交 PR。请按分类收录，每个站点附一句话说明它解决什么问题。提交前运行 `npm run format` 统一格式。",
-    "updated": "2026-12-05",
+    "updated": "2026-12-14",
     "template": false
   },
   "brand": {

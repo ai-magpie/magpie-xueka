@@ -5,7 +5,7 @@
   "items": [
     {
       "name": "Kimi",
-      "url": "https://kimi.moonshot.cn/",
+      "url": "https://www.kimi.com/",
       "description": "月之暗面的长文本 AI 助手，适合阅读论文与整理资料。"
     },
     {
@@ -15,8 +15,18 @@
     },
     {
       "name": "通义千问",
-      "url": "https://tongyi.aliyun.com/",
+      "url": "https://www.qianwen.com/",
       "description": "阿里巴巴的 AI 助手，支持长文档与多模态输入。"
+    },
+    {
+      "name": "DeepSeek",
+      "url": "https://chat.deepseek.com/",
+      "description": "深度求索的通用 AI 助手，支持深度思考、联网搜索与文件阅读。"
+    },
+    {
+      "name": "秘塔AI搜索",
+      "url": "https://metaso.cn/",
+      "description": "中文 AI 搜索引擎，给出带引用来源的答案。"
     },
     {
       "name": "NotebookLM",
@@ -34,6 +44,11 @@
       "description": "Anthropic 的 AI 助手，支持长文档阅读与写作。"
     },
     {
+      "name": "Gemini",
+      "url": "https://gemini.google.com/",
+      "description": "Google 的多模态 AI 助手，支持长文档与图像理解。"
+    },
+    {
       "name": "Notion",
       "url": "https://www.notion.com/",
       "description": "笔记、文档与数据库一体的知识管理工具。"
@@ -44,6 +59,16 @@
       "description": "基于本地 Markdown 文件的双链笔记工具。"
     },
     {
+      "name": "RemNote",
+      "url": "https://www.remnote.com/",
+      "description": "笔记与间隔重复结合的学习工具，适合构建知识库。"
+    },
+    {
+      "name": "滴答清单",
+      "url": "https://dida365.com/",
+      "description": "跨平台任务管理与番茄钟工具，支持清单、日历与提醒。"
+    },
+    {
       "name": "ChatPDF",
       "url": "https://www.chatpdf.com/",
       "description": "上传 PDF 后用对话方式提取要点与问答。"
@@ -52,6 +77,11 @@
       "name": "Mathpix",
       "url": "https://mathpix.com/",
       "description": "把公式截图与 PDF 转成 LaTeX 的 OCR 工具。"
+    },
+    {
+      "name": "Wolfram Alpha",
+      "url": "https://www.wolframalpha.com/",
+      "description": "计算知识引擎，可求解数学、物理与统计问题。"
     },
     {
       "name": "DeepL",

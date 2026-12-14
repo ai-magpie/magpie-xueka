@@ -34,14 +34,29 @@
       "description": "覆盖全球学术文献的搜索引擎，支持引用追踪。"
     },
     {
+      "name": "Web of Science",
+      "url": "https://www.webofscience.com/",
+      "description": "科睿唯安的引文索引数据库，覆盖期刊、会议与图书文献。"
+    },
+    {
       "name": "PubMed",
       "url": "https://pubmed.ncbi.nlm.nih.gov/",
       "description": "美国国家医学图书馆的生物医学文献数据库。"
     },
     {
+      "name": "PubMed Central",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/",
+      "description": "美国国家医学图书馆的生物医学全文文献库。"
+    },
+    {
       "name": "arXiv",
       "url": "https://arxiv.org/",
       "description": "物理、数学、计算机等领域的预印本论文库。"
+    },
+    {
+      "name": "ChinaXiv",
+      "url": "https://www.chinaxiv.org/",
+      "description": "中国科学院建设的预印本平台，覆盖多学科中文论文。"
     },
     {
       "name": "Semantic Scholar",
@@ -62,6 +77,16 @@
       "name": "CORE",
       "url": "https://core.ac.uk/",
       "description": "聚合开放获取论文的学术搜索引擎。"
+    },
+    {
+      "name": "DOAJ",
+      "url": "https://doaj.org/",
+      "description": "开放获取期刊目录，收录经审核的 OA 期刊。"
+    },
+    {
+      "name": "Unpaywall",
+      "url": "https://unpaywall.org/",
+      "description": "开放获取全文定位工具，可查找论文的合法免费版本。"
     },
     {
       "name": "Elicit",

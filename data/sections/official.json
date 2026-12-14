@@ -1,7 +1,7 @@
 {
   "id": "official",
   "title": "官方教育门户",
-  "description": "政策、学籍学历、考试报名、留学服务与官方公共平台。",
+  "description": "政策、学籍学历、考试报名、资格认定、留学就业与公共平台。",
   "items": [
     {
       "name": "中华人民共和国教育部",
@@ -11,7 +11,7 @@
     {
       "name": "学信网",
       "url": "https://www.chsi.com.cn/",
-      "description": "教育部学历查询与学籍学历认证的指定网站。"
+      "description": "教育部学生服务与素质发展中心主办，提供学籍学历、学位查询与认证服务。"
     },
     {
       "name": "中国教育考试网",
@@ -21,7 +21,17 @@
     {
       "name": "学位网",
       "url": "https://www.chinadegrees.cn/",
-      "description": "学位证书查询、学位认证与同等学力统考报名的官方平台。"
+      "description": "学位证书查询的官方平台，由教育部学位与研究生教育发展中心运营。"
+    },
+    {
+      "name": "中国教师资格网",
+      "url": "https://www.jszg.edu.cn/",
+      "description": "教师资格认定与中小学教师资格定期注册的官方申报网站，可查询证书真伪。"
+    },
+    {
+      "name": "国家普通话水平测试网",
+      "url": "https://www.cltt.org/",
+      "description": "国家普通话水平测试官方网站，提供测试政策、成绩查询与报名入口。"
     },
     {
       "name": "教育部留学服务中心",
@@ -29,9 +39,24 @@
       "description": "国（境）外学历学位认证、留学存档与回国就业服务的官方机构。"
     },
     {
+      "name": "教育部教育涉外监管信息网",
+      "url": "https://jsj.moe.gov.cn/",
+      "description": "发布留学预警、国外院校名单与涉外办学监管政策的官方平台。"
+    },
+    {
+      "name": "中外合作办学监管工作信息平台",
+      "url": "https://www.crs.jsj.edu.cn/",
+      "description": "公布教育部审批与复核的中外合作办学机构、项目名单及证书注册信息。"
+    },
+    {
       "name": "全国学生资助管理中心",
       "url": "https://www.xszz.edu.cn/",
       "description": "国家学生资助政策与资助信息平台的官方入口。"
+    },
+    {
+      "name": "国家大学生就业服务平台",
+      "url": "https://www.ncss.cn/",
+      "description": "教育部 24365 校园招聘服务平台，提供毕业生职位、专场招聘与毕业去向登记。"
     },
     {
       "name": "国家智慧教育平台",

@@ -29,6 +29,21 @@
       "description": "开放分享中国古代典籍与书画扫描件的数字图书馆。"
     },
     {
+      "name": "识典古籍",
+      "url": "https://www.shidianguji.com/",
+      "description": "北京大学与字节跳动共建的古籍平台，可免费阅读与检索经史子集。"
+    },
+    {
+      "name": "国家科技图书文献中心",
+      "url": "https://www.nstl.gov.cn/",
+      "description": "国家级科技文献保障机构，可检索中外文文献并申请原文传递。"
+    },
+    {
+      "name": "抗日战争与近代中日关系文献数据平台",
+      "url": "https://www.modernhistory.org.cn/",
+      "description": "免费开放抗战与近代中日关系文献，含图书、报刊、档案与影音。"
+    },
+    {
       "name": "Internet Archive",
       "url": "https://archive.org/",
       "description": "非营利数字图书馆，提供网页、图书、音频与影像存档。"
@@ -39,9 +54,19 @@
       "description": "公共领域电子书库，提供多种格式的免费下载。"
     },
     {
+      "name": "Standard Ebooks",
+      "url": "https://standardebooks.org/",
+      "description": "志愿者精校的公版电子书项目，提供排版规范的 EPUB 等格式。"
+    },
+    {
       "name": "HathiTrust",
       "url": "https://www.hathitrust.org/",
       "description": "由研究图书馆合作建立的数字化馆藏，含公共领域全文。"
+    },
+    {
+      "name": "美国国会图书馆",
+      "url": "https://www.loc.gov/",
+      "description": "美国国家图书馆，数字馆藏涵盖图书、手稿、地图与影音。"
     },
     {
       "name": "OpenStax",
@@ -54,6 +79,11 @@
       "description": "开放的教材与课程资源库，覆盖多学科。"
     },
     {
+      "name": "Open Textbook Library",
+      "url": "https://open.umn.edu/opentextbooks",
+      "description": "明尼苏达大学维护的开放教材目录，覆盖多学科并附教师评审意见。"
+    },
+    {
       "name": "OAPEN",
       "url": "https://www.oapen.org/",
       "description": "开放获取学术图书的出版与检索平台。"
@@ -62,6 +92,11 @@
       "name": "DOAB",
       "url": "https://www.doabooks.org/",
       "description": "开放获取图书目录，可检索与下载学术专著。"
+    },
+    {
+      "name": "NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/",
+      "description": "美国国家医学图书馆的免费全文图书库，覆盖生物医学与生命科学。"
     }
   ]
 }

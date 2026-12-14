@@ -4,21 +4,6 @@
   "description": "找学校、看学区与排名，收目录、社区与升学信息。",
   "items": [
     {
-      "name": "中国教育在线国际学校库",
-      "url": "https://www.eol.cn/liuxue/gjhxx/",
-      "description": "按城市与课程筛选国际学校的招生信息库。"
-    },
-    {
-      "name": "京领",
-      "url": "https://www.kinglead.com/",
-      "description": "国际学校竞争力研究与榜单发布平台。"
-    },
-    {
-      "name": "胡润百学",
-      "url": "https://www.hurun.net/",
-      "description": "胡润百学发布国际学校榜单与教育行业研究。"
-    },
-    {
       "name": "高考网",
       "url": "https://www.gaokao.com/",
       "description": "高考资讯、院校库与志愿填报参考。"
@@ -27,6 +12,11 @@
       "name": "中国教育在线",
       "url": "https://www.eol.cn/",
       "description": "综合教育门户，提供高考、考研、留学与学校信息。"
+    },
+    {
+      "name": "FindingSchool",
+      "url": "https://www.findingschool.com/",
+      "description": "面向亚洲家庭的海外中学搜索与对比平台，含寄宿美高榜单与择校工具。"
     },
     {
       "name": "Niche",

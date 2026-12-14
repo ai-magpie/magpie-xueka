@@ -14,6 +14,11 @@
       "description": "提供 SCI 期刊查询、选刊与论文润色服务的平台。"
     },
     {
+      "name": "Journal Citation Reports",
+      "url": "https://jcr.clarivate.com/",
+      "description": "科睿唯安的期刊引证报告，提供影响因子与 JCR 分区数据。"
+    },
+    {
       "name": "Overleaf",
       "url": "https://www.overleaf.com/",
       "description": "在线 LaTeX 编辑器，支持协作与期刊模板。"
@@ -39,6 +44,11 @@
       "description": "面向 Google Docs 的文献管理与引用工具。"
     },
     {
+      "name": "ORCID",
+      "url": "https://orcid.org/",
+      "description": "开放的研究者身份标识，用于关联论文、基金与审稿记录。"
+    },
+    {
       "name": "Typst",
       "url": "https://typst.app/",
       "description": "现代化的排版系统，可在线协作写论文。"
@@ -54,6 +64,11 @@
       "description": "Elsevier 的期刊匹配工具，按摘要推荐期刊。"
     },
     {
+      "name": "SciRev",
+      "url": "https://scirev.org/",
+      "description": "学者分享期刊审稿速度与投稿体验的数据库，辅助选刊。"
+    },
+    {
       "name": "Retraction Watch",
       "url": "https://retractionwatch.com/",
       "description": "追踪论文撤稿与学术不端事件的数据库。"
@@ -62,6 +77,16 @@
       "name": "Think. Check. Submit.",
       "url": "https://thinkchecksubmit.org/",
       "description": "帮助研究者识别可信期刊与避免掠夺性期刊的指南。"
+    },
+    {
+      "name": "COPE",
+      "url": "https://publicationethics.org/",
+      "description": "出版伦理委员会，提供学术出版伦理指南与不当行为处理规范。"
+    },
+    {
+      "name": "EQUATOR Network",
+      "url": "https://www.equator-network.org/",
+      "description": "医学研究报告规范库，汇集 CONSORT、PRISMA 等报告指南。"
     },
     {
       "name": "Grammarly",

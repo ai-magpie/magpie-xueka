@@ -9,6 +9,11 @@
       "description": "支持多语种与离线词库的词典软件，可导入自定义词典。"
     },
     {
+      "name": "有道词典",
+      "url": "https://dict.youdao.com/",
+      "description": "网易的多语种词典与翻译工具，含例句与发音。"
+    },
+    {
       "name": "扇贝",
       "url": "https://www.shanbay.com/",
       "description": "以单词、阅读与听力训练为主的英语学习平台。"
@@ -34,6 +39,11 @@
       "description": "开源间隔重复记忆工具，可自制语言与考试卡片。"
     },
     {
+      "name": "考满分",
+      "url": "https://www.kmf.com/",
+      "description": "托福、雅思、GRE、GMAT 的在线备考与练习平台。"
+    },
+    {
       "name": "BBC Learning English",
       "url": "https://www.bbc.co.uk/learningenglish/",
       "description": "BBC 的免费英语学习资源，含新闻、语法与听力课程。"
@@ -44,9 +54,19 @@
       "description": "剑桥大学出版社的英英/英汉词典与例句库。"
     },
     {
+      "name": "Oxford Learner's Dictionaries",
+      "url": "https://www.oxfordlearnersdictionaries.com/",
+      "description": "牛津学习者词典，提供释义、例句与发音。"
+    },
+    {
       "name": "italki",
       "url": "https://www.italki.com/",
       "description": "连接全球语言教师的在线一对一课程平台。"
+    },
+    {
+      "name": "Tandem",
+      "url": "https://tandem.net/",
+      "description": "与母语者互相练习语言的语伴社区。"
     },
     {
       "name": "LingQ",
@@ -57,6 +77,11 @@
       "name": "YouGlish",
       "url": "https://youglish.com/",
       "description": "用视频中的真实语境查询单词发音与用法。"
+    },
+    {
+      "name": "ELSA Speak",
+      "url": "https://elsaspeak.com/",
+      "description": "AI 英语发音训练工具，逐音纠音并提供反馈。"
     }
   ]
 }
