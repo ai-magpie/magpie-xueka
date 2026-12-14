@@ -24,6 +24,31 @@
       "description": "SAT、AP 等考试与大学申请服务的官方机构。"
     },
     {
+      "name": "WES",
+      "url": "https://www.wes.org/",
+      "description": "北美学历与成绩单评估机构，申请美加高校常用。"
+    },
+    {
+      "name": "托福",
+      "url": "https://toefl.neea.cn/",
+      "description": "教育部考试中心的托福网考报名与考试信息官网。"
+    },
+    {
+      "name": "雅思",
+      "url": "https://www.chinaielts.org/",
+      "description": "雅思考试中文官网，提供报名、考点与备考信息。"
+    },
+    {
+      "name": "GRE",
+      "url": "https://gre.neea.cn/",
+      "description": "教育部考试中心的 GRE 考试报名与信息官网。"
+    },
+    {
+      "name": "多邻国英语测试",
+      "url": "https://englishtest.duolingo.com/",
+      "description": "在线英语能力测试，被多国高校接受，可居家考试。"
+    },
+    {
       "name": "IB",
       "url": "https://www.ibo.org/",
       "description": "国际文凭组织官网，提供 IB 课程与学校查询。"
@@ -62,6 +87,16 @@
       "name": "EducationUSA",
       "url": "https://educationusa.state.gov/",
       "description": "美国国务院的官方留学咨询网络，提供院校与签证信息。"
+    },
+    {
+      "name": "Study UK",
+      "url": "https://study-uk.britishcouncil.org/",
+      "description": "英国文化协会的官方留学英国信息与院校搜索平台。"
+    },
+    {
+      "name": "EduCanada",
+      "url": "https://www.educanada.ca/",
+      "description": "加拿大政府官方留学门户，提供院校、签证与奖学金信息。"
     },
     {
       "name": "Campus France",

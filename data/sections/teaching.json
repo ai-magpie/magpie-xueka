@@ -24,6 +24,11 @@
       "description": "中小学教学资源与备课平台，含课件与试题。"
     },
     {
+      "name": "希沃白板",
+      "url": "https://easinote.seewo.com/",
+      "description": "希沃的互动课件工具，支持课件制作与课堂活动。"
+    },
+    {
       "name": "Teachers Pay Teachers",
       "url": "https://www.teacherspayteachers.com/",
       "description": "教师之间交易教案、课件与课堂活动的平台。"
@@ -32,6 +37,16 @@
       "name": "Edutopia",
       "url": "https://www.edutopia.org/",
       "description": "乔治·卢卡斯教育基金会的教学实践与课堂策略资源站。"
+    },
+    {
+      "name": "PhET",
+      "url": "https://phet.colorado.edu/",
+      "description": "科罗拉多大学的免费互动科学模拟，覆盖物理、化学与生物。"
+    },
+    {
+      "name": "GeoGebra",
+      "url": "https://www.geogebra.org/",
+      "description": "数学动态可视化工具，覆盖代数、几何与统计。"
     },
     {
       "name": "Kahoot!",
@@ -49,6 +64,11 @@
       "description": "互动课堂演示工具，可嵌入测验、投票与虚拟现实。"
     },
     {
+      "name": "Edpuzzle",
+      "url": "https://edpuzzle.com/",
+      "description": "用视频嵌入问题与笔记的课堂互动工具。"
+    },
+    {
       "name": "Google Classroom",
       "url": "https://classroom.google.com/",
       "description": "Google 的课堂管理与作业分发平台。"
@@ -57,6 +77,11 @@
       "name": "Canvas",
       "url": "https://www.instructure.com/canvas",
       "description": "高校与 K12 使用的学习管理系统（LMS）。"
+    },
+    {
+      "name": "ClassDojo",
+      "url": "https://www.classdojo.com/",
+      "description": "班级管理与家校沟通工具，以积分反馈课堂表现。"
     },
     {
       "name": "超星学习通",

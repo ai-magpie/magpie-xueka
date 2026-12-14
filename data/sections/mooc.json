@@ -1,7 +1,7 @@
 {
   "id": "mooc",
   "title": "大学公开课与 MOOC",
-  "description": "OCW、MOOC、在线学位与暑校，收平台和项目，不收单门课。",
+  "description": "OCW、MOOC 与在线学位，收平台和项目，不收单门课。",
   "items": [
     {
       "name": "中国大学MOOC",
@@ -24,6 +24,11 @@
       "description": "面向高校的在线课程与学分课平台。"
     },
     {
+      "name": "国家高等教育智慧教育平台",
+      "url": "https://higher.smartedu.cn/",
+      "description": "国家智慧教育平台的高等教育板块，汇聚高校课程与一流课程资源。"
+    },
+    {
       "name": "MIT OpenCourseWare",
       "url": "https://ocw.mit.edu/",
       "description": "麻省理工学院公开的课程材料库，覆盖各学科。"
@@ -37,6 +42,11 @@
       "name": "edX",
       "url": "https://www.edx.org/",
       "description": "哈佛与 MIT 创办的在线课程平台，提供微硕士与在线学位。"
+    },
+    {
+      "name": "FutureLearn",
+      "url": "https://www.futurelearn.com/",
+      "description": "英国的 MOOC 平台，汇集英欧高校课程、微证书与在线学位。"
     },
     {
       "name": "CS50",

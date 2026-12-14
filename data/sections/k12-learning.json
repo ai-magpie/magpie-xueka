@@ -14,8 +14,13 @@
       "description": "人民教育出版社官网，提供教材、教辅与课程资源。"
     },
     {
-      "name": "洋葱学院",
-      "url": "https://www.yangcong345.com/",
+      "name": "中国科普博览",
+      "url": "https://www.kepu.net.cn/",
+      "description": "中国科学院主办的科普门户，提供科学公开课、讲座与虚拟博物馆。"
+    },
+    {
+      "name": "洋葱学园",
+      "url": "https://yangcongxueyuan.com/",
       "description": "以动画微课讲解中小学数理化的学习平台。"
     },
     {

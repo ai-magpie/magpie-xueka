@@ -92,6 +92,36 @@
       "name": "同济大学",
       "url": "https://www.tongji.edu.cn/",
       "description": "教育部直属综合性大学，位于上海，本科招生信息见官网。"
+    },
+    {
+      "name": "北京师范大学",
+      "url": "https://www.bnu.edu.cn/",
+      "description": "教育部直属的师范类大学，位于北京，本科招生信息见官网。"
+    },
+    {
+      "name": "南开大学",
+      "url": "https://www.nankai.edu.cn/",
+      "description": "教育部直属综合性大学，位于天津，本科招生信息见官网。"
+    },
+    {
+      "name": "天津大学",
+      "url": "https://www.tju.edu.cn/",
+      "description": "教育部直属综合性大学，位于天津，本科招生信息见官网。"
+    },
+    {
+      "name": "东南大学",
+      "url": "https://www.seu.edu.cn/",
+      "description": "教育部直属综合性大学，位于南京，本科招生信息见官网。"
+    },
+    {
+      "name": "四川大学",
+      "url": "https://www.scu.edu.cn/",
+      "description": "教育部直属综合性大学，位于成都，本科招生信息见官网。"
+    },
+    {
+      "name": "厦门大学",
+      "url": "https://www.xmu.edu.cn/",
+      "description": "教育部直属综合性大学，位于厦门，本科招生信息见官网。"
     }
   ]
 }

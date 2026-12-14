@@ -14,6 +14,21 @@
       "description": "教育部学位中心组织的全国学科评估结果。"
     },
     {
+      "name": "自然指数",
+      "url": "https://www.nature.com/nature-index/",
+      "description": "基于高水平期刊论文的科研产出指数，可按机构与国家查看。"
+    },
+    {
+      "name": "CWTS Leiden Ranking",
+      "url": "https://www.leidenranking.com/",
+      "description": "莱顿大学发布的文献计量排名，可比较高校科研影响力与合作。"
+    },
+    {
+      "name": "NTU Ranking",
+      "url": "https://nturanking.csti.tw/",
+      "description": "以科研论文绩效为指标的全球大学排名，由台湾大学团队发布。"
+    },
+    {
       "name": "QS 世界大学排名",
       "url": "https://www.topuniversities.com/",
       "description": "QS 世界大学排名与学科排名，覆盖全球高校。"
